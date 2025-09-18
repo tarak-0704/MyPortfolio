@@ -33,47 +33,34 @@ export class ProjectsComponent {
         { name: 'HTML5' },
         { name: 'CSS3' }
       ],
-      githubUrl: 'https://github.com/yourusername/portfolio',
-      liveUrl: 'https://yourportfolio.com',
+      githubUrl: 'https://github.com/tarak-0704/MyPortfolio',
       featured: true
     },
     {
-      title: 'E-commerce Platform',
-      description: 'Full-stack e-commerce platform with user authentication, product catalog, and payment integration.',
+      title: 'Argument Simulator',
+      description: '',
       technologies: [
-        { name: 'React', highlighted: true },
-        { name: 'Node.js', highlighted: true },
-        { name: 'Express' },
-        { name: 'MongoDB' },
-        { name: 'Stripe' }
-      ],
-      githubUrl: 'https://github.com/yourusername/ecommerce',
-      featured: true
-    },
-    {
-      title: 'Task Management App',
-      description: 'A collaborative task management application with real-time updates and team collaboration features.',
-      technologies: [
-        { name: 'Vue.js', highlighted: true },
+        { name: 'Angular', highlighted: true },
+        { name: 'TypeScript', highlighted: true },
+        { name: 'Bootstrap', highlighted: true },
         { name: 'Firebase', highlighted: true },
-        { name: 'Vuex' },
-        { name: 'Vuetify' }
+        { name: 'HTML5' },
+        { name: 'CSS3' }
       ],
-      githubUrl: 'https://github.com/yourusername/task-manager',
-      liveUrl: 'https://taskmanager.yourportfolio.com',
+      githubUrl: 'https://github.com/tarak-0704/Argument-Simulator',
       featured: true
     },
     {
-      title: 'Weather Dashboard',
-      description: 'Real-time weather information dashboard with 5-day forecast and location-based weather data.',
+      title: 'Book Store App(Only Backend)',
+      description: '',
       technologies: [
-        { name: 'React', highlighted: true },
-        { name: 'OpenWeather API' },
-        { name: 'Chart.js' },
-        { name: 'Geolocation API' }
+        { name: 'Springboot', highlighted: true },
+        { name: 'MySQl', highlighted: true },
+        { name: 'Postman' },
+        { name: 'JAVA' }
       ],
-      githubUrl: 'https://github.com/yourusername/weather-dashboard',
-      liveUrl: 'https://weather.yourportfolio.com'
+      githubUrl: 'https://github.com/tarak-0704/Book-Store',
+      featured: true
     }
   ];
 

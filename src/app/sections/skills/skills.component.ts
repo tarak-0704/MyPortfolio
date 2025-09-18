@@ -10,61 +10,38 @@ export class SkillsComponent {
     {
       title: 'Frontend',
       skills: [
-        { name: 'React', highlighted: true },
-        { name: 'Next.js', highlighted: true },
-        { name: 'TypeScript', highlighted: true },
-        { name: 'Tailwind CSS', highlighted: true },
-        { name: 'Redux' },
-        { name: 'Vue.js' },
-        { name: 'Gatsby' },
-        { name: 'Svelte' },
+        { name: 'Angular', highlighted: true },
+        { name: 'Bootstrap', highlighted: true },
+        { name: 'HTML' },
+        { name: 'CSS' }
       ],
     },
     {
       title: 'Backend',
       skills: [
-        { name: 'Node.js', highlighted: true },
-        { name: 'Express.js' },
-        { name: 'Python' },
-        { name: 'Django' },
+        { name: 'Java SpringBoot', highlighted: true },
         { name: 'RESTful APIs' },
-        { name: 'GraphQL' },
-        { name: 'Ruby on Rails' },
-        { name: 'Go' },
+        { name: 'Hibernate' }
       ],
     },
     {
       title: 'Databases',
       skills: [
-        { name: 'MongoDB' }, { name: 'PostgreSQL' }, { name: 'MySQL' },
-        { name: 'Redis' }, { name: 'Firebase' }, { name: 'Cassandra' },
-        { name: 'DynamoDB' },
-      ],
-    },
-    {
-      title: 'Cloud & DevOps',
-      skills: [
-        { name: 'AWS', highlighted: true },
-        { name: 'Docker', highlighted: true },
-        { name: 'Kubernetes', highlighted: true },
-        { name: 'CI/CD' }, { name: 'Git Actions' }, { name: 'Serverless' },
-        { name: 'Terraform' }, { name: 'Azure' },
+        { name: 'PostgreSQL' }, { name: 'MySQL' },
+        { name: 'Firebase' }
       ],
     },
     {
       title: 'Testing & Tools',
       skills: [
-        { name: 'Git' }, { name: 'Jira' }, { name: 'Figma' },
-        { name: 'Jest' }, { name: 'Cypress' }, { name: 'Stripe API' },
-        { name: 'Postman' }, { name: 'VS Code' }, { name: 'GitHub Copilot' },
+        { name: 'Git' }, { name: 'Github' }, { name: 'Figma' },
+        { name: 'Postman' }, { name: 'VS Code' }
       ],
     },
     {
       title: 'Languages & Concepts',
       skills: [
-        { name: 'JavaScript' }, { name: 'HTML5' }, { name: 'CSS3' },
-        { name: 'Agile Methodologies' }, { name: 'Scrum' },
-        { name: 'Problem-Solving' }, { name: 'Communication' }, { name: 'Teamwork' },
+        { name: 'JavaScript' }, { name: 'JAVA' }
       ],
     },
   ];

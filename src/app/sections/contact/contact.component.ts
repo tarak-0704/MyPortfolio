@@ -13,10 +13,10 @@ export class ContactComponent {
   submitError = false;
 
   socialLinks = [
-    { name: 'GitHub', icon: 'fab fa-github', url: 'https://github.com/yourusername' },
-    { name: 'LinkedIn', icon: 'fab fa-linkedin-in', url: 'https://linkedin.com/in/yourusername' },
-    { name: 'Twitter', icon: 'fab fa-twitter', url: 'https://twitter.com/yourusername' },
-    { name: 'Email', icon: 'fas fa-envelope', url: 'mailto:youremail@example.com' }
+    { name: 'GitHub', icon: 'fab fa-github', url: 'https://github.com/tarak-0704' },
+    { name: 'LinkedIn', icon: 'fab fa-linkedin-in', url: 'https://linkedin.com/in/taraka-manikanta-nallana-bba76a267' },
+    { name: 'Twitter', icon: 'fab fa-twitter', url: 'https://x.com/TarakaManikant3' },
+    { name: 'Email', icon: 'fas fa-envelope', url: 'mailto:tarakamanikanta8@gmail.com' }
   ];
 
   constructor(private fb: FormBuilder) {
