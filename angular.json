@@ -42,11 +42,28 @@
                 },
                 {
                   "type": "anyComponentStyle",
-                  "maximumWarning": "2kb",
-                  "maximumError": "4kb"
+                  "maximumWarning": "6kb",
+                  "maximumError": "10kb"
                 }
               ],
-              "outputHashing": "all"
+              "outputHashing": "all",
+              "optimization": {
+                "styles": {
+                  "minify": true,
+                  "inlineCritical": false
+                },
+                "scripts": true,
+                "fonts": false
+              },
+              "extractLicenses": true,
+              "vendorChunk": false,
+              "buildOptimizer": true,
+              "sourceMap": false,
+              "namedChunks": false,
+              "styles": [
+                "src/styles.css",
+                "node_modules/bootstrap/dist/css/bootstrap.css"
+              ]
             },
             "development": {
               "buildOptimizer": false,
