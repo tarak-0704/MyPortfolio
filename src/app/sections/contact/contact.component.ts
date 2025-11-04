@@ -16,7 +16,7 @@ export class ContactComponent {
     { name: 'GitHub', icon: 'fab fa-github', url: 'https://github.com/tarak-0704' },
     { name: 'LinkedIn', icon: 'fab fa-linkedin-in', url: 'https://linkedin.com/in/taraka-manikanta-nallana-bba76a267' },
     { name: 'Twitter', icon: 'fab fa-twitter', url: 'https://x.com/TarakaManikant3' },
-    { name: 'Email', icon: 'fas fa-envelope', url: 'mailto:tarakamanikanta8@gmail.com' }
+    { name: 'Instagram', icon: 'fab fa-instagram', url: 'https://www.instagram.com/tarak_0704/' }
   ];
 
   constructor(private fb: FormBuilder) {

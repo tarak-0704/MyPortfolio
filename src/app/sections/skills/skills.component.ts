@@ -20,21 +20,13 @@ export class SkillsComponent {
       title: 'Backend',
       skills: [
         { name: 'Java SpringBoot', highlighted: true },
-        { name: 'RESTful APIs' },
-        { name: 'Hibernate' }
-      ],
-    },
-    {
-      title: 'Databases',
-      skills: [
-        { name: 'PostgreSQL' }, { name: 'MySQL' },
-        { name: 'Firebase' }
+        { name: 'RESTful APIs' }
       ],
     },
     {
       title: 'Testing & Tools',
       skills: [
-        { name: 'Git' }, { name: 'Github' }, { name: 'Figma' },
+        { name: 'MySQL', highlighted: true }, { name: 'Git' }, { name: 'Github' }, { name: 'Figma' },
         { name: 'Postman' }, { name: 'VS Code' }
       ],
     },

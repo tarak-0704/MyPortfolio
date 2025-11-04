@@ -7,7 +7,6 @@ import { AppComponent } from './app.component';
 import { HeroComponent } from './sections/hero/hero.component';
 import { SkillsComponent } from './sections/skills/skills.component';
 import { ProjectsComponent } from './sections/projects/projects.component';
-import { EducationComponent } from './sections/education/education.component';
 import { ContactComponent } from './sections/contact/contact.component';
 
 @NgModule({
@@ -16,7 +15,6 @@ import { ContactComponent } from './sections/contact/contact.component';
     HeroComponent,
     SkillsComponent,
     ProjectsComponent,
-    EducationComponent,
     ContactComponent
   ],
   imports: [

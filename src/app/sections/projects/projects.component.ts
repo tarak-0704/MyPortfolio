@@ -37,20 +37,6 @@ export class ProjectsComponent {
       featured: true
     },
     {
-      title: 'Argument Simulator',
-      description: '',
-      technologies: [
-        { name: 'Angular', highlighted: true },
-        { name: 'TypeScript', highlighted: true },
-        { name: 'Bootstrap', highlighted: true },
-        { name: 'Firebase', highlighted: true },
-        { name: 'HTML5' },
-        { name: 'CSS3' }
-      ],
-      githubUrl: 'https://github.com/tarak-0704/Argument-Simulator',
-      featured: true
-    },
-    {
       title: 'Book Store App(Only Backend)',
       description: '',
       technologies: [
